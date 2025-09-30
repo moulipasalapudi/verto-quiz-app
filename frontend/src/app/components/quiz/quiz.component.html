@@ -1,0 +1,46 @@
+<div class="quiz-container">
+    <div *ngIf="questions.length > 0">
+        <h2>Question {{currentQuestionIndex + 1}} of {{questions.length}}</h2>
+        <p>{{questions[currentQuestionIndex].questionText}}</p>
+        <ul>
+            <li>
+             <label>
+          <input type="radio" name="option" (click)="selectOption('A')" [checked]="isOptionSelected('A')">
+        {{questions[currentQuestionIndex].optionA}}
+             </label>
+             <label>
+            <input type="radio" name="option" (click)="selectOption('B')" [checked]="isOptionSelected('B')">
+        {{questions[currentQuestionIndex].optionB}}
+             </label>
+             <label>
+            <input type="radio" name="option" (click)="selectOption('C')" [checked]="isOptionSelected('C')">
+        {{questions[currentQuestionIndex].optionC}}
+             </label>
+                <label>
+            <input type="radio" name="option" (click)="selectOption('D')" [checked]="isOptionSelected('D')">
+        {{questions[currentQuestionIndex].optionD}}
+                </label>
+
+            </li>
+        </ul>
+
+
+    </div>
+  <div class="timer">
+    Time Left: {{timerValue}} seconds
+
+  </div>
+  <div class ="navigation-buttons">
+    <button mat-raised-button color="primary" (click)="goToPreviousQuestion()" [disabled]="currentQuestionIndex === 0">
+      Previous
+    </button>
+    <button mat-raised-button color="primary" (click)="goToNextQuestion()" [disabled]="currentQuestionIndex === questions.length - 1">
+      Next
+    </button>
+    <button mat-raised-button color="accent" (click)="submit()" [disabled]="answers.length !== questions.length">
+      Submit Quiz
+    </button>
+  </div>
+
+
+</div>

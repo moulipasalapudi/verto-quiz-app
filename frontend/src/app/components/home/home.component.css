@@ -1,0 +1,72 @@
+
+.home-container {
+  height: 100vh;
+  background: linear-gradient(135deg, #2193b0, #6dd5ed);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+.home-overlay {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 50px 40px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.7s ease-in-out;
+}
+
+
+.home-content {
+  text-align: center;
+  color: #ffffff;
+}
+
+.home-content h1 {
+  font-size: 3.2rem;
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+}
+
+.home-content p {
+  font-size: 1.2rem;
+  margin-bottom: 0.6rem;
+}
+
+.tagline {
+  font-style: italic;
+  font-size: 1.1rem;
+  color: #f1f1f1;
+}
+
+.start-btn {
+  margin-top: 20px;
+  padding: 14px 32px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #2193b0;
+  transition: all 0.3s ease;
+}
+
+.start-btn:hover {
+  background-color: #2193b0;
+  color: #ffffff;
+  transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
