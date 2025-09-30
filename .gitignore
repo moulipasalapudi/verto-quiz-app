@@ -1,0 +1,27 @@
+# Java/Spring Boot
+target/
+*.log
+*.class
+*.jar
+*.war
+*.iml
+*.ipr
+*.iws
+/.idea/
+*.db
+
+# Maven
+.mvn/
+!mvnw
+!mvnw.cmd
+
+# Node/Angular
+node_modules/
+dist/
+.angular/
+.vscode/
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+
